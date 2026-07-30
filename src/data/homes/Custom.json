@@ -1,0 +1,36 @@
+[
+  {
+    "id": "cat-002",
+    "title": "GUEST HOUSE PROJECT",
+    "baseImage": "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780950969/0_mw13nx.webp",
+    "gallery": [
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780950969/1-01_hqu2sq.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780950968/2_ymwkn6.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780950968/3_xwions.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780950969/4_el8xp2.webp"
+    ],
+    "bedrooms": 1,
+    "bathrooms": 2,
+    "squareFootage": 1890,
+    "garage" : "N/A",
+    "stories" : 1
+  },
+  {
+    "id": "cat-004",
+    "title": "BIG HOUSE PROJECT",
+    "baseImage": "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781032373/0_s4xrzi.webp",
+    "gallery": [
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781032373/1_zwry7m.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781032373/2_hvkqex.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781032372/3d_esnjmo.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781033003/4_fiwpw9.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/4_2_usxmqa.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781032372/5_oxtasb.webp"
+    ],
+    "bedrooms": 4,
+    "bathrooms": 4.5,
+    "squareFootage": 7595,
+    "garage" : "N/A",
+    "stories" : 2
+  }
+]

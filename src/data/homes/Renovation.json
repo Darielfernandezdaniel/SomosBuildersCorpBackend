@@ -1,0 +1,19 @@
+[
+ {
+    "id": "cat-005",
+    "title": "NAPLES POOL PROJECT",
+    "baseImage": "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781036265/0_azte3s.webp",
+    "gallery": [
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781036265/1_foup4r.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781036265/2_mmlfpo.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781036265/3_kpeyjr.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781036265/4_yg3joq.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781036265/0.1_o7hcfk.webp"
+    ],
+    "bedrooms": "N/A",
+    "bathrooms": "N/A",
+    "squareFootage": 800,
+    "garage" : "N/A",
+    "stories" : "N/A"
+  }
+]

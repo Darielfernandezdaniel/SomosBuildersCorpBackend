@@ -1,0 +1,41 @@
+[
+{
+    "id": "cat-001",
+    "title": "CAPE CORAL PROJECT",
+    "baseImage": "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940756/5_hor6qc.webp",
+    "gallery": [
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940756/1_1_yqojnd.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940756/3d_qgt07u.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940756/2_yqjgjz.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940756/4_j4n4at.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940757/6_m4mxkh.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940757/7_utplqy.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1780940757/6_1_xfrzs4.webp"
+    ],
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "squareFootage": 2761,
+    "stories" : 1,
+    "garage" :2,
+    "description_en": "This spacious 4-bedroom, 3-bathroom home blends modern design with everyday comfort. The open-concept living and dining area flows seamlessly into a chef-inspired kitchen featuring quartz countertops, custom cabinetry, and stainless steel appliances. <br> Large windows fill the space with natural light, while the covered patio offers the perfect spot for outdoor gatherings. Upstairs, the primary suite includes a walk-in closet and a spa-like bathroom, complemented by three additional bedrooms ideal for family or guests.",
+    "description_es": "Esta espaciosa casa de 4 habitaciones y 3 baños combina un diseño moderno con la comodidad del día a día. El área de living y comedor de concepto abierto se conecta con una cocina de estilo gourmet, con encimeras de cuarzo, gabinetes a medida y electrodomésticos de acero inoxidable. <br> Los amplios ventanales llenan el espacio de luz natural, mientras que el patio cubierto es el lugar perfecto para reuniones al aire libre. En el segundo piso, la habitación principal cuenta con un walk-in closet y un baño tipo spa, junto a tres habitaciones adicionales ideales para la familia o visitas."
+},
+{
+    "id": "cat-002",
+    "title": "DUPLEX PROJECT",
+    "baseImage": "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/00_fbyron.webp",
+    "gallery": [
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/0_1_mhpsen.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022359/1_qw9mbk.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/2_1_pz1voy.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/3_1_enipzi.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/4_2_usxmqa.webp",
+      "https://res.cloudinary.com/dqhcqev6a/image/upload/v1781022358/5_t5waln.webp"
+    ],
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "squareFootage": 2240,
+    "garage" : 4,
+    "stories" : 1
+  }
+]
