@@ -171,7 +171,6 @@ export function buildClientEmail(contactData: ContactDataFormDto): string {
 
         <tr>
           <td style="background:#2c2c2c;padding:24px 40px;text-align:center;border-radius:0 0 12px 12px;">
-            <p style="margin:0 0 4px;font-size:13px;color:rgba(255,255,255,0.6);">hello@somosbuilderscorp.com</p>
             <p style="margin:0;font-size:12px;color:rgba(255,255,255,0.3);">© Somos Builders · Design & Construction · All rights reserved</p>
           </td>
         </tr>

@@ -25,7 +25,7 @@ export class SendContactDataService {
   }
 
   async sendToSendGrid(contactData: ContactDataFormDto) {
-    const senderInfo = { name: 'Somos Builders', email: 'SusanSS@somosbuilderscorp.com' };
+    const senderInfo = { name: 'Somos Builders', email: 'Susana@somosbuilderscorp.com' };
     
     const contactInfo = [
       contactData.email ? `Email: ${contactData.email}` : null,
@@ -34,7 +34,7 @@ export class SendContactDataService {
 
     const msgToMe = {
       sender: senderInfo,
-      to: [{ email: 'SusanSS@somosbuilderscorp.com' }],
+      to: [{ email: 'Susana@somosbuilderscorp.com' }],
       subject: `Nuevo contacto: ${contactData.name}`,
       htmlContent: `
         <p><strong>Nombre:</strong> ${contactData.name}</p>
